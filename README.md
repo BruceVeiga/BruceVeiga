@@ -41,7 +41,7 @@ App instalável para a família registrar o ensino em casa em menos de um minuto
 
 `React` `TypeScript` `PWA` `Supabase` `PostgreSQL` `Cloudflare Pages` `Cloudflare R2` `jsPDF`
 
-### [Sites para pequenos negócios: da prévia ao cliente mensal](https://github.com/BruceVeiga/gerador-de-sites-em-massa)
+### [Sites para pequenos negócios: da prévia ao cliente mensal](https://github.com/BruceVeiga/agencia-para-pequenos-negocios)
 
 Uma agência de uma pessoa só, montada como produto: a IA monta a lista de negócios a procurar, cada um ganha um site pronto, e um quadro de vendas leva cada negócio do primeiro contato ao cliente mensal.
 
