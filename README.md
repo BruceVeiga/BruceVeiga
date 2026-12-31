@@ -2,14 +2,14 @@
 
 **Desenvolvedor de sistemas para operações · IA aplicada ao desenvolvimento**
 
-Construo sistemas web para problemas reais de operação. Levanto as regras com quem vai usar, escrevo os critérios de aceite antes do código, modelo o banco com as permissões no servidor, faço as telas para celular e computador, testo e coloco no ar. Os projetos daqui nasceram de problemas que eu conheço por dentro: cobrança que se perdia em grupos de WhatsApp, o registro do ensino em casa, a venda de sites para pequenos negócios.
+Antes do código, foram 15 anos em operação de risco, monitoramento de frota e sinistros de carga, e é de lá que vêm os problemas que resolvo. Construo sistemas web para problemas reais de operação. Levanto as regras com quem vai usar, escrevo os critérios de aceite antes do código, modelo o banco com as permissões no servidor, faço as telas para celular e computador, testo e coloco no ar. Os projetos daqui nasceram de problemas que eu conheço por dentro: cobrança que se perdia em grupos de WhatsApp, o registro do ensino em casa, a venda de sites para pequenos negócios.
 
 Desenvolvo com agentes de IA, seguindo um guia próprio de boas práticas: regra escrita antes do código, teste que precisa falhar quando a regra é quebrada e verificação automática em todo envio.
 
 - 🔭 Construindo um **sistema de registro e fechamento de acionamentos** para pronta resposta
 - 🌱 Aprofundando em **agentes de IA no desenvolvimento**, **PostgreSQL com permissões no banco** e **Cloudflare**
 - 💬 Pode falar comigo sobre sistemas para operações, transporte de cargas e IA no desenvolvimento
-- 📫 [LinkedIn](https://www.linkedin.com/in/bruceveiga/)
+- 📫 [LinkedIn](https://www.linkedin.com/in/bruceveiga/) · w.v.bruce@gmail.com · Itajaí, SC
 
 ---
 
@@ -22,7 +22,7 @@ Sistema para uma empresa de pronta resposta registrar todo acionamento na hora e
 - **Numeração sem buraco:** número sequencial na mesma transação da abertura; 50 aberturas ao mesmo tempo dão 50 números seguidos.
 - **Permissão no banco:** três perfis, tabelas fechadas e 102 funções que conferem quem chama. Um teste percorre todas como cada perfil com um preço marcado que nunca pode aparecer.
 - **Fechamento por cliente:** guarda uma cópia das linhas, dos preços e do total, e sai em PDF e Excel da mesma fonte.
-- **Agente em campo sem login:** link de 3 dias, só daquele acionamento, para mandar notas e fotos pelo celular.
+- **Equipe de pronta resposta em campo sem login:** link de 3 dias, só daquele acionamento, para mandar notas e fotos pelo celular.
 - **Nada se apaga:** gatilhos no banco recusam excluir as tabelas principais, e o histórico não aceita nem alteração.
 - **Qualidade:** 683 testes automáticos e análise de segurança em todo envio.
 
@@ -45,7 +45,7 @@ App instalável para a família registrar o ensino em casa em menos de um minuto
 
 Uma agência de uma pessoa só, montada como produto: a IA monta a lista de negócios a procurar, cada um ganha um site pronto, e um quadro de vendas leva cada negócio do primeiro contato ao cliente mensal.
 
-- **Lista de prospecção com IA:** a partir de ramos e bairros escolhidos, 100 negócios sem site funcional, com contatos, nota no Google e mensagem de abordagem própria.
+- **Lista de prospecção com IA:** a partir de ramos e bairros escolhidos, 100 negócios sem site funcional na lista, 98 com prévia no ar, com contatos, nota no Google e mensagem de abordagem própria.
 - **Gerador de sites:** um arquivo de dados e um comando por site; 98 prévias no ar, cada uma com tema, cores e texto próprios.
 - **Publicação por pasta:** cada site publica sozinho quando a pasta dele muda.
 - **Imagem do site inteiro** em colunas, para mostrar a prévia pelo celular.
