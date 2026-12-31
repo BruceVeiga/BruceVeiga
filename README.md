@@ -1,22 +1,72 @@
-# Bruce Veiga
+# Oi, eu sou o Bruce 👋
 
-**Desenvolvedor de sistemas para operações: das regras do negócio ao sistema no ar, com IA no processo.**
+**Desenvolvedor de sistemas para operações · IA aplicada ao desenvolvimento**
 
-Construo sistemas web para problemas reais de operação. Levanto as regras com quem vai usar, escrevo os critérios de aceite antes do código, modelo o banco com as permissões no servidor, faço as telas para celular e computador, testo e coloco no ar. Tenho mais de 15 anos em risco no transporte de cargas, e é de lá que vêm muitos dos problemas que resolvo.
+Construo sistemas web para problemas reais de operação. Levanto as regras com quem vai usar, escrevo os critérios de aceite antes do código, modelo o banco com as permissões no servidor, faço as telas para celular e computador, testo e coloco no ar. Os projetos daqui nasceram de problemas que eu conheço por dentro: cobrança que se perdia em grupos de WhatsApp, o registro do ensino em casa, a venda de sites para pequenos negócios.
+
+Desenvolvo com agentes de IA, seguindo um guia próprio de boas práticas: regra escrita antes do código, teste que precisa falhar quando a regra é quebrada e verificação automática em todo envio.
+
+- 🔭 Construindo um **sistema de registro e fechamento de acionamentos** para pronta resposta
+- 🌱 Aprofundando em **agentes de IA no desenvolvimento**, **PostgreSQL com permissões no banco** e **Cloudflare**
+- 💬 Pode falar comigo sobre sistemas para operações, transporte de cargas e IA no desenvolvimento
+- 📫 [LinkedIn](https://www.linkedin.com/in/bruceveiga/)
+
+---
 
 ## Projetos
 
-| Projeto | O que é | Estado |
-|---|---|---|
-| [Registro e fechamento de acionamentos](https://github.com/BruceVeiga/registro-e-fechamento-de-acionamentos) | Registro numerado de todo acionamento de pronta resposta, do pedido ao fechamento do mês por cliente | Pronto, em teste com dados fictícios |
-| [Registro de estudos e portfólio para famílias](https://github.com/BruceVeiga/registro-de-estudos-e-portfolio) | App de registro e portfólio de homeschool, com permissões finas entre família e tutor | Em uso pela minha família |
-| [Gerador de sites para pequenos negócios](https://github.com/BruceVeiga/gerador-de-sites-em-massa) | Uma planilha de negócios vira um site publicado para cada um | 98 sites no ar como prévia |
-| [Controle de vendas e briefing para uma agência de sites](https://github.com/BruceVeiga/controle-de-vendas-e-briefing) | Funil de vendas pelo WhatsApp, proposta, briefing por link e cobrança | Pronto para o primeiro contato |
-| [Jogo de tarefas da casa](https://github.com/BruceVeiga/jogo-de-tarefas-da-casa) | Corrida de barco em que as tarefas de casa são o vento | Protótipo jogável |
+### [Registro e fechamento de acionamentos](https://github.com/BruceVeiga/registro-e-fechamento-de-acionamentos)
 
-## Com o que eu construo
+Sistema para uma empresa de pronta resposta registrar todo acionamento na hora em que chega e levá-lo até o fechamento do mês, sem perder cobrança.
 
-React e TypeScript, Supabase com PostgreSQL (regras de acesso no banco, perfis por função), Cloudflare Workers, Pages e R2, Vitest e Playwright, e verificação automática em todo envio de código.
+- **Numeração sem buraco:** número sequencial na mesma transação da abertura; 50 aberturas ao mesmo tempo dão 50 números seguidos.
+- **Permissão no banco:** três perfis, tabelas fechadas e 102 funções que conferem quem chama. Um teste percorre todas como cada perfil com um preço marcado que nunca pode aparecer.
+- **Fechamento por cliente:** guarda uma cópia das linhas, dos preços e do total, e sai em PDF e Excel da mesma fonte.
+- **Agente em campo sem login:** link de 3 dias, só daquele acionamento, para mandar notas e fotos pelo celular.
+- **Nada se apaga:** gatilhos no banco recusam excluir as tabelas principais, e o histórico não aceita nem alteração.
+- **Qualidade:** 683 testes automáticos e análise de segurança em todo envio.
+
+`React` `TypeScript` `Supabase` `PostgreSQL` `Cloudflare Workers` `Vitest` `Playwright` `Semgrep`
+
+### [Registro de estudos e portfólio para famílias](https://github.com/BruceVeiga/registro-de-estudos-e-portfolio)
+
+App instalável para a família registrar o ensino em casa em menos de um minuto e gerar o portfólio em PDF, com uma regra no centro: o tutor vê só o que um tutor deve ver.
+
+- **Acesso por família e por matéria no banco:** responsável vê tudo; tutor, só as matérias e os alunos dele, sem data de nascimento nem gastos.
+- **Funciona sem internet:** o id do registro nasce no aparelho, e reenviar a fila nunca duplica.
+- **BNCC:** 1.397 habilidades carregadas do PDF oficial do MEC, com sugestões por regra, sem IA.
+- **Arquivos guardados por conteúdo**, uma vez só, com limite de espaço por família.
+- **Cópia diária** do banco e dos arquivos para outro provedor, com restauração testada a cada envio.
+- **Qualidade:** 609 testes do app e 473 conferências de acesso no banco.
+
+`React` `TypeScript` `PWA` `Supabase` `PostgreSQL` `Cloudflare Pages` `Cloudflare R2` `jsPDF`
+
+### [Sites para pequenos negócios: da prévia ao cliente mensal](https://github.com/BruceVeiga/gerador-de-sites-em-massa)
+
+Uma agência de uma pessoa só, montada como produto: a IA monta a lista de negócios a procurar, cada um ganha um site pronto, e um quadro de vendas leva cada negócio do primeiro contato ao cliente mensal.
+
+- **Lista de prospecção com IA:** a partir de ramos e bairros escolhidos, 100 negócios sem site funcional, com contatos, nota no Google e mensagem de abordagem própria.
+- **Gerador de sites:** um arquivo de dados e um comando por site; 98 prévias no ar, cada uma com tema, cores e texto próprios.
+- **Publicação por pasta:** cada site publica sozinho quando a pasta dele muda.
+- **Imagem do site inteiro** em colunas, para mostrar a prévia pelo celular.
+- **Funil de 8 etapas** com a tela do dia, mensagens prontas que abrem o WhatsApp e proposta calculada.
+- **Briefing por link** com consulta de domínio .br, e cobrança mensal com aviso de atraso.
+
+`Python` `HTML` `CSS` `JavaScript` `Cloudflare Workers` `Cloudflare Pages` `Cloudflare D1`
+
+### [Jogo de tarefas da casa](https://github.com/BruceVeiga/jogo-de-tarefas-da-casa)
+
+Jogo de corrida no celular contra a procrastinação nas tarefas de casa: a ronda do dia é o vento do barco, e um rival avança toda noite, um pouco mais quando a ronda não foi feita.
+
+- **Peso das tarefas:** metade do vento vem das tarefas que mais ficam para depois, e o bônus da tarefa adiada do dia só entra quando há vento. Fazer só as fáceis não leva o barco longe.
+- **Sem castigo:** um dia ruim não tira nada do que foi conquistado, e a vantagem do rival tem teto, para a corrida nunca parecer perdida.
+- **Regras numa função pura:** 12 constantes num arquivo só, e a corrida é refeita do zero a partir dos dias marcados, o que permite corrigir o dia de ontem.
+- **Calibrado por simulação:** 60 temporadas sorteadas por perfil de uso. Com 80% da ronda e três tarefas adiadas por semana, a mediana até o porto é de 31 dias; quem pula as tarefas mais pesadas não chega nem em 120.
+- **Progresso guardado** no banco da página, com cópia no aparelho se a conexão cair, e arte em SVG desenhada no próprio código.
+
+`JavaScript` `SVG` `Playwright`
+
+---
 
 ## O que eu cuido num sistema
 
@@ -25,3 +75,5 @@ React e TypeScript, Supabase com PostgreSQL (regras de acesso no banco, perfis p
 - **Histórico que não se reescreve calado.** O que foi registrado não some, nem direto no banco.
 - **Critério de aceite escrito antes do código.** E teste que precisa falhar quando a regra é quebrada de propósito.
 - **Estado honesto.** Prefiro listar o que falta a esconder.
+
+Os códigos são privados, porque guardam regras e dados de quem usa. Cada projeto tem uma página de apresentação, e mostro o sistema funcionando em conversa.
